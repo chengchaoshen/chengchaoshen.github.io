@@ -10,15 +10,15 @@
             "Pu Wang", 
             "Hingchin Chen", 
             "Runci Bai",
+            "Guangwei Gao",
+            "Siyuan Yao",
+            "Pengwen Dai", 
+            "Zhuoran Zheng",
             "Chen Wu", 
             {
                 "name": "Chengchao Shen*",
                 "is_me": true
-            },
-            "Guangwei Gao",
-            "Siyuan Yao",
-            "Pengwen Dai", 
-            "Zhuoran Zheng"
+            }
         ],
         "venue": {
             "name": "AAAI Conference on Artificial Intelligence",
